@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاستغفار</title>
+    <link rel="icon" href="Capture d’écran 2026-05-17 154538.png">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+            text-decoration: none;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        body{
+            background-image: radial-gradient(green,rgb(92, 163, 92));
+            height: 100vh;
+            display: flex;
+            justify-content: space-evenly;
+            flex-direction: column;
+            text-align: center;
+            align-items: center;
+        }
+        button{
+            background-color: green;
+            border: none;
+            padding: 1rem 2rem;
+            border-radius: 2rem;
+            font-size: 30px;
+            cursor: pointer;
+            box-shadow: 0px 0px 17px 1px black;
+            transition: 0.7s;
+        }
+        button:hover{
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body>
+    <h1>الاستغفار</h1>
+    <h1 id="num">0</h1>
+    <button onclick="addnum()">استغفر</button>
+    <script>
+        let count = 0;
+        function addnum() {
+            count++;
+            document.getElementById("num").innerText=count;
+        }
+    </script>
+</body>
+</html>
