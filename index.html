@@ -4,18 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>الاستغفار</title>
-    <link rel="icon" href="Capture d’écran 2026-05-17 154538.png">
+    <link rel="icon" href="logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@700&family=Cairo:wght@600;700&display=swap" rel="stylesheet">
     <style>
+        :root{
+            --green-deep: #0a3b2a;
+            --green-mid: #1b7a4b;
+            --cream: #f6efd9;
+            --gold: #e0b94a;
+            --gold-dark: #b98d1f;
+        }
         *{
             margin: 0;
             padding: 0;
             box-sizing: border-box;
             scroll-behavior: smooth;
             text-decoration: none;
-            font-family: 'Courier New', Courier, monospace;
+            font-family: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
         }
         body{
-            background-image: radial-gradient(green,rgb(92, 163, 92));
+            background-image: radial-gradient(circle at 50% 40%, var(--green-mid), var(--green-deep) 75%);
+            color: var(--cream);
             height: 100vh;
             display: flex;
             justify-content: space-evenly;
@@ -23,18 +34,42 @@
             text-align: center;
             align-items: center;
         }
+        h1{
+            font-family: 'Amiri', 'Cairo', serif;
+            font-weight: 700;
+            font-size: 1.8rem;
+            color: var(--cream);
+            text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+        }
+        h1#num{
+            font-family: 'Cairo', 'Segoe UI', Arial, sans-serif;
+            font-weight: 700;
+            font-size: 3rem;
+            color: var(--gold);
+            letter-spacing: 2px;
+        }
         button{
-            background-color: green;
-            border: none;
-            padding: 1rem 2rem;
+            font-family: 'Cairo', 'Segoe UI', Tahoma, Arial, sans-serif;
+            font-weight: 700;
+            color: var(--green-deep);
+            background-image: linear-gradient(180deg, var(--gold), var(--gold-dark));
+            border: 2px solid var(--cream);
+            padding: 0.6rem 2rem;
             border-radius: 2rem;
-            font-size: 30px;
+            font-size: 20px;
             cursor: pointer;
-            box-shadow: 0px 0px 17px 1px black;
+            box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.45);
             transition: 0.7s;
         }
         button:hover{
             transform: scale(1.1);
+        }
+        button:active{
+            transform: scale(0.97);
+        }
+        button:focus-visible{
+            outline: 3px solid var(--cream);
+            outline-offset: 4px;
         }
     </style>
 </head>
